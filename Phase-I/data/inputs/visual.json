@@ -1,0 +1,1610 @@
+{
+  "bodies": [
+    {
+      "n": "Trunk",
+      "v": 134996,
+      "f": 269297,
+      "mass": 4850.50854491717,
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "n": "RightThighProx",
+      "v": 1211,
+      "f": 2418,
+      "mass": 290.4255715367195,
+      "groups": [
+        5
+      ]
+    },
+    {
+      "n": "RightThighDist",
+      "v": 1262,
+      "f": 2520,
+      "mass": 290.42559354586683,
+      "groups": [
+        5
+      ]
+    },
+    {
+      "n": "RightShankProx",
+      "v": 1479,
+      "f": 2950,
+      "mass": 229.53124253027377,
+      "groups": [
+        6
+      ]
+    },
+    {
+      "n": "RightShankDist",
+      "v": 1531,
+      "f": 3054,
+      "mass": 229.53123231904502,
+      "groups": [
+        6
+      ]
+    },
+    {
+      "n": "RightTarsusProx",
+      "v": 1516,
+      "f": 3024,
+      "mass": 43.6676018999614,
+      "groups": [
+        7
+      ]
+    },
+    {
+      "n": "RightTarsusDist",
+      "v": 5415,
+      "f": 10810,
+      "mass": 43.66760285183405,
+      "groups": [
+        7
+      ]
+    },
+    {
+      "n": "RightPesDigits",
+      "v": 13735,
+      "f": 27418,
+      "mass": 46.21659331105444,
+      "groups": [
+        8
+      ]
+    },
+    {
+      "n": "RightArm",
+      "v": 1304,
+      "f": 2604,
+      "mass": 2.602728637802356,
+      "groups": [
+        4
+      ]
+    },
+    {
+      "n": "RightForearm",
+      "v": 1446,
+      "f": 2884,
+      "mass": 0.721613585092393,
+      "groups": [
+        4
+      ]
+    },
+    {
+      "n": "RightHand",
+      "v": 4616,
+      "f": 9194,
+      "mass": 1.2038065427871893,
+      "groups": [
+        4
+      ]
+    },
+    {
+      "n": "LeftThighProx",
+      "v": 1211,
+      "f": 2418,
+      "mass": 290.4255715367195,
+      "groups": [
+        5
+      ]
+    },
+    {
+      "n": "LeftThighDist",
+      "v": 1262,
+      "f": 2520,
+      "mass": 290.42559354586683,
+      "groups": [
+        5
+      ]
+    },
+    {
+      "n": "LeftShankProx",
+      "v": 1479,
+      "f": 2950,
+      "mass": 229.53124253027386,
+      "groups": [
+        6
+      ]
+    },
+    {
+      "n": "LeftShankDist",
+      "v": 1531,
+      "f": 3054,
+      "mass": 229.53123231904502,
+      "groups": [
+        6
+      ]
+    },
+    {
+      "n": "LeftTarsusProx",
+      "v": 1516,
+      "f": 3024,
+      "mass": 43.667601899961404,
+      "groups": [
+        7
+      ]
+    },
+    {
+      "n": "LeftTarsusDist",
+      "v": 5415,
+      "f": 10810,
+      "mass": 43.66760285183405,
+      "groups": [
+        7
+      ]
+    },
+    {
+      "n": "LeftPesDigits",
+      "v": 12913,
+      "f": 25778,
+      "mass": 46.21659331105444,
+      "groups": [
+        8
+      ]
+    },
+    {
+      "n": "LeftArm",
+      "v": 1304,
+      "f": 2604,
+      "mass": 2.602728637802356,
+      "groups": [
+        4
+      ]
+    },
+    {
+      "n": "LeftForearm",
+      "v": 1446,
+      "f": 2884,
+      "mass": 0.721613585092393,
+      "groups": [
+        4
+      ]
+    },
+    {
+      "n": "LeftHand",
+      "v": 4325,
+      "f": 8618,
+      "mass": 1.2038065427871893,
+      "groups": [
+        4
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_22_Untitled.097",
+      "first": 0,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_21_Untitled.115",
+      "first": 92,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_20_Untitled.138",
+      "first": 184,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_19_Untitled.154",
+      "first": 276,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_18_Untitled.189",
+      "first": 368,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_16_Untitled.044",
+      "first": 460,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_14_Untitled.021",
+      "first": 552,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_13_Untitled.156",
+      "first": 644,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_11_Untitled.066",
+      "first": 736,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_9_Untitled.047",
+      "first": 828,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_8_Untitled.114",
+      "first": 920,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_6_Untitled.160",
+      "first": 1012,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_5_Untitled.109",
+      "first": 1104,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_3_Untitled.052",
+      "first": 1196,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_2_Untitled.043",
+      "first": 1288,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_1_Untitled.163",
+      "first": 1380,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_0_2_Untitled.113",
+      "first": 1472,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_04_0_Untitled.062",
+      "first": 1564,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_5_Untitled.091",
+      "first": 1656,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_4_Untitled.112",
+      "first": 1748,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_3_Untitled.133",
+      "first": 1840,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_2_Untitled.161",
+      "first": 1932,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_1_Untitled.180",
+      "first": 2024,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_03_0_Untitled.025",
+      "first": 2116,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_7_Untitled.018",
+      "first": 2208,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_6_Untitled.095",
+      "first": 2300,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_5_Untitled.058",
+      "first": 2392,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_4_Untitled.088",
+      "first": 2484,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_3_Untitled.111",
+      "first": 2576,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_2_Untitled.061",
+      "first": 2668,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_1_Untitled.157",
+      "first": 2760,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_2_2_Untitled.080",
+      "first": 2852,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_Untitled.176",
+      "first": 2944,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_1_Untitled.142",
+      "first": 3036,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_2_Untitled.117",
+      "first": 3128,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_3_Untitled.130",
+      "first": 3220,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_4_Untitled.137",
+      "first": 3312,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "gorgo_haemal_arch_02_0_5_Untitled.068",
+      "first": 3404,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_21_Untitled.119",
+      "first": 3496,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_20_Untitled.145",
+      "first": 4070,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_19_Untitled.056",
+      "first": 4644,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_18_Untitled.072",
+      "first": 5218,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_17_Untitled.122",
+      "first": 5792,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_16_Untitled.179",
+      "first": 6366,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_15_Untitled.053",
+      "first": 6940,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_14_Untitled.076",
+      "first": 7514,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_13_Untitled.126",
+      "first": 8088,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_12_Untitled.183",
+      "first": 8662,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_11_Untitled.023",
+      "first": 9236,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_10_Untitled.081",
+      "first": 9810,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_9_Untitled.178",
+      "first": 10384,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "prox_caudal_8_Untitled.187",
+      "first": 10958,
+      "nv": 574,
+      "nf": 1148,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_8_Untitled.027",
+      "first": 11532,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_7_Untitled.174",
+      "first": 12570,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_6_Untitled.134",
+      "first": 13608,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_5_Untitled.190",
+      "first": 14646,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_4_Untitled.028",
+      "first": 15684,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_3_Untitled.087",
+      "first": 16722,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_2_Untitled.020",
+      "first": 17760,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_1_Untitled.194",
+      "first": 18798,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_prox_caudal_0_Untitled.089",
+      "first": 19836,
+      "nv": 1038,
+      "nf": 2076,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_9_Untitled.090",
+      "first": 20874,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_8_Untitled.046",
+      "first": 22224,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_7_Untitled.070",
+      "first": 23574,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_6_Untitled.073",
+      "first": 24924,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_5_Untitled.092",
+      "first": 26274,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_4_Untitled.071",
+      "first": 27624,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_3_Untitled.029",
+      "first": 28974,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_2_Untitled.037",
+      "first": 30324,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_1_Untitled.009",
+      "first": 31674,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "mid_caudal_0_Untitled.146",
+      "first": 33024,
+      "nv": 1350,
+      "nf": 2700,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_9_Untitled.129",
+      "first": 34374,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_8_Untitled.040",
+      "first": 35215,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_7_Untitled.098",
+      "first": 36056,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_6_Untitled.150",
+      "first": 36897,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_5_Untitled.136",
+      "first": 37738,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_4_Untitled.165",
+      "first": 38579,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_3_Untitled.184",
+      "first": 39420,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_2_Untitled.007",
+      "first": 40261,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_1_Untitled.019",
+      "first": 41102,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distal_caudal_10_0_Untitled.039",
+      "first": 41943,
+      "nv": 841,
+      "nf": 1682,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "distalmost_caudal_Untitled.169",
+      "first": 42784,
+      "nv": 92,
+      "nf": 180,
+      "group": 3
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_sacrals_Untitled.015",
+      "first": 42876,
+      "nv": 3751,
+      "nf": 7474,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "scap_corcoid_Cube_Untitled.057",
+      "first": 46627,
+      "nv": 3186,
+      "nf": 6372,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "furcula_Untitled.042",
+      "first": 49813,
+      "nv": 92,
+      "nf": 180,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "gastralia_Untitled.004",
+      "first": 49905,
+      "nv": 3074,
+      "nf": 6020,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_11_Untitled.168",
+      "first": 52979,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_10_Untitled.035",
+      "first": 55286,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_9_Untitled.099",
+      "first": 57593,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_8_Untitled.162",
+      "first": 59900,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_7_Untitled.054",
+      "first": 62207,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_6_Untitled.128",
+      "first": 64514,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_5_Untitled.167",
+      "first": 66821,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_4_Untitled.164",
+      "first": 69128,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_3_Untitled.083",
+      "first": 71435,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_2_Untitled.078",
+      "first": 73742,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_1_Untitled.139",
+      "first": 76049,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "dorsal_0_Untitled.171",
+      "first": 78356,
+      "nv": 2307,
+      "nf": 4614,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_3.001_Untitled.198",
+      "first": 80663,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_11_Untitled.149",
+      "first": 81195,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_10_Untitled.060",
+      "first": 81727,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_9_Untitled.172",
+      "first": 82259,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_8_Untitled.173",
+      "first": 82791,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_6_Untitled.131",
+      "first": 83323,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_5_Untitled.127",
+      "first": 83855,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_4_Untitled.123",
+      "first": 84387,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_3_Untitled.010",
+      "first": 84919,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_2_Untitled.181",
+      "first": 85451,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_1_Untitled.063",
+      "first": 85983,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "rib_pair_0_Untitled.077",
+      "first": 86515,
+      "nv": 532,
+      "nf": 1056,
+      "group": 2
+    },
+    {
+      "body": "Trunk",
+      "name": "atlas_axis_Untitled.153",
+      "first": 87047,
+      "nv": 700,
+      "nf": 1396,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_skull_Untitled.059",
+      "first": 87747,
+      "nv": 26850,
+      "nf": 53717,
+      "group": 0
+    },
+    {
+      "body": "Trunk",
+      "name": "Upper_teeth_Untitled.186",
+      "first": 114597,
+      "nv": 619,
+      "nf": 1122,
+      "group": 10
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_mandible_Untitled.082",
+      "first": 115216,
+      "nv": 3281,
+      "nf": 6578,
+      "group": 9
+    },
+    {
+      "body": "Trunk",
+      "name": "lower_teeth_Untitled.108",
+      "first": 118497,
+      "nv": 538,
+      "nf": 972,
+      "group": 11
+    },
+    {
+      "body": "Trunk",
+      "name": "palette_Untitled.132",
+      "first": 119035,
+      "nv": 1941,
+      "nf": 3870,
+      "group": 0
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_Untitled.086",
+      "first": 120976,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_10_Untitled.079",
+      "first": 121815,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_1_Untitled.191",
+      "first": 122378,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_9_Untitled.135",
+      "first": 123217,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_2_Untitled.196",
+      "first": 123780,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_8_Untitled.036",
+      "first": 124619,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_3_Untitled.195",
+      "first": 125182,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_7_Untitled.107",
+      "first": 126021,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_4_Untitled.075",
+      "first": 126584,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_6_Untitled.147",
+      "first": 127423,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_5_Untitled.118",
+      "first": 127986,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_5_Untitled.101",
+      "first": 128825,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_6_Untitled.170",
+      "first": 129388,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_4_Untitled.141",
+      "first": 130227,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_7_Untitled.011",
+      "first": 130790,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_3_Untitled.192",
+      "first": 131629,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_8_Untitled.034",
+      "first": 132192,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_2_Untitled.024",
+      "first": 133031,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_cervical_9_Untitled.143",
+      "first": 133594,
+      "nv": 839,
+      "nf": 1678,
+      "group": 1
+    },
+    {
+      "body": "Trunk",
+      "name": "stan_c_ribs_Untitled.094",
+      "first": 134433,
+      "nv": 563,
+      "nf": 1118,
+      "group": 1
+    },
+    {
+      "body": "RightThighProx",
+      "name": "RightThighProx.obj",
+      "first": 0,
+      "nv": 1211,
+      "nf": 2418,
+      "group": 5
+    },
+    {
+      "body": "RightThighDist",
+      "name": "RightThighDist.obj",
+      "first": 0,
+      "nv": 1262,
+      "nf": 2520,
+      "group": 5
+    },
+    {
+      "body": "RightShankProx",
+      "name": "RightShankProx.obj",
+      "first": 0,
+      "nv": 1479,
+      "nf": 2950,
+      "group": 6
+    },
+    {
+      "body": "RightShankDist",
+      "name": "RightShankDist.obj",
+      "first": 0,
+      "nv": 1531,
+      "nf": 3054,
+      "group": 6
+    },
+    {
+      "body": "RightTarsusProx",
+      "name": "RightTarsusProx.obj",
+      "first": 0,
+      "nv": 1516,
+      "nf": 3024,
+      "group": 7
+    },
+    {
+      "body": "RightTarsusDist",
+      "name": "RightTarsusDist.obj",
+      "first": 0,
+      "nv": 5415,
+      "nf": 10810,
+      "group": 7
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_04_Untitled.067",
+      "first": 0,
+      "nv": 1661,
+      "nf": 3314,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_03_Untitled.050",
+      "first": 1661,
+      "nv": 830,
+      "nf": 1656,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_03_II_Untitled.065",
+      "first": 2491,
+      "nv": 830,
+      "nf": 1656,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_03_III_Untitled.093",
+      "first": 3321,
+      "nv": 830,
+      "nf": 1656,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_ungual_03_Untitled.064",
+      "first": 4151,
+      "nv": 1824,
+      "nf": 3644,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_02_Untitled.105",
+      "first": 5975,
+      "nv": 810,
+      "nf": 1616,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_phalange_02_II_Untitled.048",
+      "first": 6785,
+      "nv": 830,
+      "nf": 1656,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_ungual_2_Untitled.008",
+      "first": 7615,
+      "nv": 1824,
+      "nf": 3644,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_04_II_Untitled.085",
+      "first": 9439,
+      "nv": 824,
+      "nf": 1644,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_04_III_Untitled.026",
+      "first": 10263,
+      "nv": 824,
+      "nf": 1644,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_digit_04_IV_Untitled.188",
+      "first": 11087,
+      "nv": 824,
+      "nf": 1644,
+      "group": 8
+    },
+    {
+      "body": "RightPesDigits",
+      "name": "R_ungual_04_Untitled.182",
+      "first": 11911,
+      "nv": 1824,
+      "nf": 3644,
+      "group": 8
+    },
+    {
+      "body": "RightArm",
+      "name": "R_humerus_Untitled.049",
+      "first": 0,
+      "nv": 1304,
+      "nf": 2604,
+      "group": 4
+    },
+    {
+      "body": "RightForearm",
+      "name": "R_ulna_Untitled.031",
+      "first": 0,
+      "nv": 665,
+      "nf": 1326,
+      "group": 4
+    },
+    {
+      "body": "RightForearm",
+      "name": "R_radius_Untitled.013",
+      "first": 665,
+      "nv": 781,
+      "nf": 1558,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_2_I_Untitled.116",
+      "first": 0,
+      "nv": 650,
+      "nf": 1296,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_2_claw_Untitled.158",
+      "first": 650,
+      "nv": 553,
+      "nf": 1102,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_2_II_Untitled.104",
+      "first": 1203,
+      "nv": 586,
+      "nf": 1168,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_2_III_Untitled.159",
+      "first": 1789,
+      "nv": 623,
+      "nf": 1242,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_3_Untitled.155",
+      "first": 2412,
+      "nv": 415,
+      "nf": 820,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_1_II_1_Untitled.069",
+      "first": 2827,
+      "nv": 586,
+      "nf": 1168,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_1_I_1_Untitled.051",
+      "first": 3413,
+      "nv": 650,
+      "nf": 1296,
+      "group": 4
+    },
+    {
+      "body": "RightHand",
+      "name": "R_1_claw_1_Untitled.148",
+      "first": 4063,
+      "nv": 553,
+      "nf": 1102,
+      "group": 4
+    },
+    {
+      "body": "LeftThighProx",
+      "name": "LeftThighProx.obj",
+      "first": 0,
+      "nv": 1211,
+      "nf": 2418,
+      "group": 5
+    },
+    {
+      "body": "LeftThighDist",
+      "name": "LeftThighDist.obj",
+      "first": 0,
+      "nv": 1262,
+      "nf": 2520,
+      "group": 5
+    },
+    {
+      "body": "LeftShankProx",
+      "name": "LeftShankProx.obj",
+      "first": 0,
+      "nv": 1479,
+      "nf": 2950,
+      "group": 6
+    },
+    {
+      "body": "LeftShankDist",
+      "name": "LeftShankDist.obj",
+      "first": 0,
+      "nv": 1531,
+      "nf": 3054,
+      "group": 6
+    },
+    {
+      "body": "LeftTarsusProx",
+      "name": "LeftTarsusProx.obj",
+      "first": 0,
+      "nv": 1516,
+      "nf": 3024,
+      "group": 7
+    },
+    {
+      "body": "LeftTarsusDist",
+      "name": "LeftTarsusDist.obj",
+      "first": 0,
+      "nv": 5415,
+      "nf": 10810,
+      "group": 7
+    },
+    {
+      "body": "LeftPesDigits",
+      "name": "LeftPesDigits.obj",
+      "first": 0,
+      "nv": 12913,
+      "nf": 25778,
+      "group": 8
+    },
+    {
+      "body": "LeftArm",
+      "name": "LeftArm.obj",
+      "first": 0,
+      "nv": 1304,
+      "nf": 2604,
+      "group": 4
+    },
+    {
+      "body": "LeftForearm",
+      "name": "LeftForearm.obj",
+      "first": 0,
+      "nv": 1446,
+      "nf": 2884,
+      "group": 4
+    },
+    {
+      "body": "LeftHand",
+      "name": "LeftHand.obj",
+      "first": 0,
+      "nv": 4325,
+      "nf": 8618,
+      "group": 4
+    }
+  ],
+  "nv": 200913,
+  "nf": 400833,
+  "extent": [
+    12.53188705444336,
+    1.5029737949371338,
+    3.8168554306030273
+  ],
+  "reference": "10.6084/m9.figshare.4700275.v1",
+  "method": "quadric LOD and 54-view exposure"
+}

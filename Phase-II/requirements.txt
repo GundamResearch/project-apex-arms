@@ -1,0 +1,25 @@
+# PROJECT APEX II | direct imports in the analysis source. Reference system: CPython 3.12.16, Windows x86-64.
+# No installation is needed for the browser, PDF files or python verify.py.
+# Do not install these on top of a working scientific environment.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+openpyxl==3.1.5
+xlrd==2.0.2
+lxml==6.2.1
+h5py==3.16.0
+python-flint==0.9.0
+mpmath==1.4.1
+clarabel==0.11.1
+networkx==3.7
+shapely==2.2.0
+requests==2.34.2
+psutil==7.2.2
+pefile==2024.8.26
+capstone==5.0.9
+fast-simplification==0.2.0
+pymupdf==2.2
+pypdf==7.4.0
+playwright==1.66.0
+ziglang==0.15.2
+# NVIDIA stack only for selected research runs, see requirements-cuda.txt.

@@ -1,0 +1,42 @@
+[
+  {
+    "backend": "cpu_d",
+    "n": 262144,
+    "feasible": 15411,
+    "flips": 0,
+    "max_feasible": 7.838323078584686e-16,
+    "max_normalized_abs": 1.8082612096714735e-15
+  },
+  {
+    "backend": "cpu_f",
+    "n": 262144,
+    "feasible": 15411,
+    "flips": 0,
+    "max_feasible": 1.1494477062534528e-06,
+    "max_normalized_abs": 5.935316580849313e-05
+  },
+  {
+    "backend": "cpu_v16",
+    "n": 262144,
+    "feasible": 15411,
+    "flips": 0,
+    "max_feasible": 1.1494477062534528e-06,
+    "max_normalized_abs": 5.935316580849313e-05
+  },
+  {
+    "backend": "cuda_f",
+    "n": 262144,
+    "feasible": 15411,
+    "flips": 0,
+    "max_feasible": 1.1337108606101789e-06,
+    "max_normalized_abs": 4.4249997507983944e-05
+  },
+  {
+    "backend": "cuda_d",
+    "n": 262144,
+    "feasible": 15411,
+    "flips": 0,
+    "max_feasible": 1.5707092169211548e-15,
+    "max_normalized_abs": 6.652267278695056e-14
+  }
+]

@@ -1,0 +1,351 @@
+{
+  "mass": {
+    "n": 39,
+    "OLS": 1067.3515097093461,
+    "SMA": 1073.2924232554292,
+    "MA": 1079.26639377819,
+    "SMA_published": 1073.292,
+    "rounded_hull_m3": 6.714,
+    "prediction_rounded_kg": 7206.085329736952,
+    "inferred_unrounded_hull_m3": 6.714382626630124,
+    "reported_supplement_kg": 7206.496,
+    "reported_text_kg": 7206.7,
+    "bootstrap_seed": 961201,
+    "bootstrap_B": 50000,
+    "sma_bootstrap_025_50_975": [
+      1012.7611489742618,
+      1077.85092102148,
+      1419.4493677687176
+    ],
+    "leave_one_min_max": [
+      1046.5155993864887,
+      1174.0657677328736
+    ],
+    "largest_influence": "Loxodonta africana"
+  },
+  "bite": {
+    "torque_Nm": 16262.083999999999,
+    "arms_m": [
+      1.3,
+      0.95,
+      0.67
+    ],
+    "forces_N": [
+      12509.295384615383,
+      17117.983157894738,
+      24271.767164179102
+    ],
+    "ref_N": [
+      12509.295384615385,
+      17117.983157894738,
+      24271.767164179106
+    ],
+    "max_err_N": 3.637978807091713e-12,
+    "width_m": 0.772,
+    "skull_length_m": 1.265,
+    "pcsa_residual_cm2": 0.0,
+    "contractile_residual_N": 0.0,
+    "vertical_over_total_max": 1.0023947458763356,
+    "clipped_force_change_pct": -0.006801677926715488,
+    "reconstructed_jaw_muscle_kg_if_rho1056": 120.87040791406045,
+    "S2_n": 69,
+    "S2_max_err_N": 1.6370904631912708e-11,
+    "S2_npress": 42,
+    "S2_max_err_MPa": 0.0,
+    "left_m5_area_mm2": [
+      16.297,
+      76.711,
+      108.692,
+      178.196,
+      268.945,
+      271.076,
+      356.365
+    ],
+    "left_m5_depth_mm": [
+      1,
+      7,
+      13,
+      19,
+      25,
+      31,
+      37
+    ]
+  },
+  "turn": {
+    "n": 36,
+    "max_err": 4.547473508864641e-13,
+    "mismatches": [],
+    "compare": [
+      {
+        "taxon": "Acrocanthosaurus atokensis",
+        "S3_row": 31,
+        "area_cm2": 2551.25,
+        "Table3_mass_kg": 5474.1,
+        "S3_mass2legs_kg": 5602.930269867099,
+        "Table3_axial": 14979.0,
+        "S3_axial": 15243.182071751982,
+        "Table3_withleg": 15377.24,
+        "S3_withleg": 15377.23603029804,
+        "Table3_A_over_I": 0.17032178383069632,
+        "S3_A_over_I": 0.16736990924800854,
+        "S3_A_over_withleg": 0.16591083046219926
+      },
+      {
+        "taxon": "Giganotosaurus carolinii",
+        "S3_row": 32,
+        "area_cm2": 3540.64,
+        "Table3_mass_kg": 6907.6,
+        "S3_mass2legs_kg": 6907.643856602781,
+        "Table3_axial": 35821.0,
+        "S3_axial": 26357.1,
+        "Table3_withleg": 26593.36,
+        "S3_withleg": 26593.35969013635,
+        "Table3_A_over_I": 0.09884257837581306,
+        "S3_A_over_I": 0.1343334433606125,
+        "S3_A_over_withleg": 0.13314000341646365
+      },
+      {
+        "taxon": "Tyrannosaurus rex (midsize adult)",
+        "S3_row": 16,
+        "area_cm2": 4786.49,
+        "Table3_mass_kg": 6986.6,
+        "S3_mass2legs_kg": 6986.6262071490655,
+        "Table3_axial": 18175.0,
+        "S3_axial": 18175.478476829994,
+        "Table3_withleg": 18276.08,
+        "S3_withleg": 18276.082283359778,
+        "Table3_A_over_I": 0.2633557083906465,
+        "S3_A_over_I": 0.2633487754449927,
+        "S3_A_over_withleg": 0.26189912727401427
+      },
+      {
+        "taxon": "Tyrannosaurus rex (adult)",
+        "S3_row": 42,
+        "area_cm2": 6661.8,
+        "Table3_mass_kg": 9130.87,
+        "S3_mass2legs_kg": 8922.78086574547,
+        "Table3_axial": 28847.0,
+        "S3_axial": 28847,
+        "Table3_withleg": 29297.0,
+        "S3_withleg": 29296.69615838397,
+        "Table3_A_over_I": 0.2309356258883073,
+        "S3_A_over_I": 0.2309356258883073,
+        "S3_A_over_withleg": 0.2273908280983268
+      }
+    ]
+  },
+  "skull": {
+    "dataset_doi": "10.17632/7sshbwc6ms.1",
+    "files": [
+      "Albertosaurus cranium CAE.cae",
+      "Albertosaurus mandible CAE.cae",
+      "Alioramus cranium all muscles CAE.cae",
+      "Alioramus mandible CAE.cae",
+      "Bistahieversor cranium.cae",
+      "Bistahieversor mandible.cae",
+      "Daspletosaurus cranium CAE.cae",
+      "Daspletosaurus mandible.cae",
+      "Raptorex cranium CAE.cae",
+      "Raptorex mandible CAE.cae",
+      "Sue cranium.cae",
+      "Sue mandible.cae",
+      "Wankel mandible.cae",
+      "WankelrexcraniumCAE.cae"
+    ],
+    "n_files": 14,
+    "filenames_mention_Stan": 0,
+    "differences": 12,
+    "max_abs_diff_pp": 4.721471690238843e-05,
+    "Sue": [
+      {
+        "table": 1,
+        "taxon": "Tyrannosaurus rex (FMNH PR 2081)",
+        "muscle_change_pct": 10,
+        "base": 9.201477,
+        "trial": 9.790244,
+        "symmetric_pct": 6.200249045360334,
+        "article_pct": 6.20025,
+        "error_pp": -9.546396659843026e-07
+      },
+      {
+        "table": 1,
+        "taxon": "Tyrannosaurus rex (FMNH PR 2081)",
+        "muscle_change_pct": -10,
+        "base": 9.201477,
+        "trial": 9.110124,
+        "symmetric_pct": 0.9977609276217823,
+        "article_pct": 0.997761,
+        "error_pp": -7.237821775252229e-08
+      },
+      {
+        "table": 2,
+        "taxon": "Tyrannosaurus rex (FMNH PR 2081)",
+        "muscle_change_pct": 10,
+        "base": 11.9148,
+        "trial": 12.3112,
+        "symmetric_pct": 3.272517130355815,
+        "article_pct": 3.27252,
+        "error_pp": -2.8696441849440646e-06
+      },
+      {
+        "table": 2,
+        "taxon": "Tyrannosaurus rex (FMNH PR 2081)",
+        "muscle_change_pct": -10,
+        "base": 11.9148,
+        "trial": 13.2155,
+        "symmetric_pct": 10.351647214716902,
+        "article_pct": 10.3516,
+        "error_pp": 4.721471690238843e-05
+      }
+    ],
+    "cae_solved": false
+  },
+  "body": {
+    "hip_origin": [
+      -1.0166500000000036,
+      -4.662069341687669e-16,
+      2.9856299999999987
+    ],
+    "whole_mass": 7206.495718438044,
+    "COM": [
+      0.6578267356711682,
+      0.0004197865027269692,
+      -0.4693934153822305
+    ],
+    "whole_I": [
+      [
+        4936.809234101547,
+        44.91080172104224,
+        -1044.1091471787659
+      ],
+      [
+        44.91080172104224,
+        21690.099085248912,
+        8.315740264864312
+      ],
+      [
+        -1044.1091471787659,
+        8.315740264864337,
+        18379.2268698008
+      ]
+    ],
+    "trunk_mass": 4850.50854491717,
+    "trunk_COM": [
+      0.9051660018435865,
+      0.0006236850438548214,
+      -0.1264245137454485
+    ],
+    "trunk_I": [
+      [
+        1217.5818130406115,
+        45.65904990528055,
+        323.8292983705291
+      ],
+      [
+        45.65904990528055,
+        17485.202606368228,
+        9.353286231070392
+      ],
+      [
+        323.8292983705291,
+        9.353286231070392,
+        16853.034461649382
+      ]
+    ],
+    "reg_L": [
+      [
+        0.9998094442642579,
+        0.0,
+        0.0
+      ],
+      [
+        2.1099284975234645e-06,
+        1.0000654520332315,
+        0.0
+      ],
+      [
+        -1.5116487927603185e-05,
+        1.9031430030510275e-06,
+        1.0000543768585575
+      ]
+    ],
+    "raw_cm_error_m": [
+      -0.000481463309108629,
+      4.968713483484042e-06,
+      -1.610920325800791e-05
+    ],
+    "raw_I_error_pct": [
+      -0.012191963057472943,
+      0.035474614092434464,
+      0.03723374149675607
+    ],
+    "registered_cm_abs_m": 4.440892098500626e-16,
+    "registered_I_abs": 7.275957614183426e-12,
+    "hull_m3": 6.7153833087218455,
+    "unsplit_axial_m3": 11.768300046201357,
+    "total_length": 12.531575,
+    "head_x": 5.0977590000000035,
+    "tail_x": -7.433815999999997,
+    "xml_integration_step_s": 0.0001,
+    "muscles": 78,
+    "bodies": 21
+  },
+  "gait4": {
+    "code": "4",
+    "steps": 36035,
+    "duration": 3.6035000000000004,
+    "cycle": 1.0597265706720738,
+    "cycles": 3,
+    "score_m": 20.082241881774358,
+    "mean_speed_m_s": 5.5729823454348155,
+    "full_duration": false,
+    "mean_speed_in_full_cycles_m_s": 5.559061509774953,
+    "peak5_MPa": 100.05467658287805,
+    "limit_MPa": 100.0,
+    "max_rel_beam_error": 1.1070358403923404e-11,
+    "max_momentum_error_Ns": [
+      2.0304469217080623e-10,
+      2.873434823413845e-11,
+      4.3655745685100555e-11
+    ],
+    "duty_left_right": [
+      0.5107734893523325,
+      0.5164040137145733
+    ],
+    "flight_fraction": 6.291088672894844e-05,
+    "flight_all": 5.5501595670875536e-05,
+    "longest_flight_s": 0.0002,
+    "max_abs_v16_v17_bodies_joints": 0.0,
+    "contacts": "2017 GRFs only; 2016 CLI contact lists empty",
+    "dt": 0.0001
+  },
+  "gait5": {
+    "code": "5",
+    "steps": 100001,
+    "duration": 10.0001,
+    "cycle": 0.9421203265167674,
+    "cycles": 10,
+    "score_m": 77.00357624206835,
+    "mean_speed_m_s": 7.700280621400621,
+    "full_duration": true,
+    "mean_speed_in_full_cycles_m_s": 7.702357865964033,
+    "peak5_MPa": 329.33400824565393,
+    "limit_MPa": 400.0,
+    "max_rel_beam_error": 1.0638040492612734e-11,
+    "max_momentum_error_Ns": [
+      3.956301952712238e-10,
+      3.8198777474462986e-11,
+      5.897163646295667e-09
+    ],
+    "duty_left_right": [
+      0.40740033116800406,
+      0.40366407676304505
+    ],
+    "flight_fraction": 0.18893559206895089,
+    "flight_all": 0.1860781392186078,
+    "longest_flight_s": 0.10300000000000001,
+    "max_abs_v16_v17_bodies_joints": 0.0,
+    "contacts": "2017 GRFs only; 2016 CLI contact lists empty",
+    "dt": 0.0001
+  }
+}

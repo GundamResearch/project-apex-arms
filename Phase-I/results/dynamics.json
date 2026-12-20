@@ -1,0 +1,255 @@
+{
+  "time_s": 1.5152819999930216,
+  "groups": [
+    {
+      "arm": "F",
+      "entered": 24576,
+      "valid": 24569,
+      "strict": 324,
+      "within5": 5974,
+      "front": 14440,
+      "strict_front": 179,
+      "best_floor": 1.0233570047800273,
+      "best_id": "FE2-0399258",
+      "best_geo": 1.394972450955041
+    },
+    {
+      "arm": "O",
+      "entered": 24576,
+      "valid": 24567,
+      "strict": 2281,
+      "within5": 6465,
+      "front": 11373,
+      "strict_front": 961,
+      "best_floor": 1.078274862956576,
+      "best_id": "OE2-0281409",
+      "best_geo": 1.4375238975289522
+    },
+    {
+      "arm": "FE1",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 43,
+      "within5": 656,
+      "front": 3437,
+      "strict_front": 33,
+      "best_floor": 1.0203790259467214,
+      "best_id": "FE1-1020906",
+      "best_geo": 1.394972450955041
+    },
+    {
+      "arm": "FE2",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 43,
+      "within5": 694,
+      "front": 3361,
+      "strict_front": 35,
+      "best_floor": 1.0233570047800273,
+      "best_id": "FE2-0399258",
+      "best_geo": 1.3660982249800946
+    },
+    {
+      "arm": "FE3",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 41,
+      "within5": 627,
+      "front": 3235,
+      "strict_front": 33,
+      "best_floor": 1.0102018355289044,
+      "best_id": "FE3-0656945",
+      "best_geo": 1.3805613012229507
+    },
+    {
+      "arm": "FR1",
+      "entered": 4096,
+      "valid": 4095,
+      "strict": 69,
+      "within5": 1355,
+      "front": 1490,
+      "strict_front": 30,
+      "best_floor": 1.0132019770254157,
+      "best_id": "FR1-0059343",
+      "best_geo": 1.291156801307358
+    },
+    {
+      "arm": "FR2",
+      "entered": 4096,
+      "valid": 4094,
+      "strict": 67,
+      "within5": 1320,
+      "front": 1481,
+      "strict_front": 27,
+      "best_floor": 1.0146356217008852,
+      "best_id": "FR2-0198809",
+      "best_geo": 1.253844440739752
+    },
+    {
+      "arm": "FR3",
+      "entered": 4096,
+      "valid": 4092,
+      "strict": 61,
+      "within5": 1322,
+      "front": 1436,
+      "strict_front": 21,
+      "best_floor": 1.0157149908105065,
+      "best_id": "FR3-0573439",
+      "best_geo": 1.3074018054337597
+    },
+    {
+      "arm": "OE1",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 305,
+      "within5": 916,
+      "front": 3200,
+      "strict_front": 247,
+      "best_floor": 1.0688949818735536,
+      "best_id": "OE1-0601809",
+      "best_geo": 1.427370680930496
+    },
+    {
+      "arm": "OE2",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 474,
+      "within5": 1004,
+      "front": 3373,
+      "strict_front": 401,
+      "best_floor": 1.078274862956576,
+      "best_id": "OE2-0281409",
+      "best_geo": 1.4365514166854272
+    },
+    {
+      "arm": "OE3",
+      "entered": 4096,
+      "valid": 4096,
+      "strict": 413,
+      "within5": 956,
+      "front": 3205,
+      "strict_front": 308,
+      "best_floor": 1.0778950038222859,
+      "best_id": "OE3-0868060",
+      "best_geo": 1.4375238975289522
+    },
+    {
+      "arm": "OR1",
+      "entered": 4096,
+      "valid": 4095,
+      "strict": 369,
+      "within5": 1188,
+      "front": 540,
+      "strict_front": 1,
+      "best_floor": 1.0342438115023087,
+      "best_id": "OR1-0308333",
+      "best_geo": 1.303646442665449
+    },
+    {
+      "arm": "OR2",
+      "entered": 4096,
+      "valid": 4091,
+      "strict": 372,
+      "within5": 1204,
+      "front": 543,
+      "strict_front": 2,
+      "best_floor": 1.0335825500697395,
+      "best_id": "OR2-0861189",
+      "best_geo": 1.298091324459308
+    },
+    {
+      "arm": "OR3",
+      "entered": 4096,
+      "valid": 4093,
+      "strict": 348,
+      "within5": 1197,
+      "front": 512,
+      "strict_front": 2,
+      "best_floor": 1.0263159474160202,
+      "best_id": "OR3-0320816",
+      "best_geo": 1.2908775570196123
+    }
+  ],
+  "baseline": {
+    "tag": "Stan",
+    "feasible": true,
+    "front": false,
+    "strict": false,
+    "mass": 7206.495718438044,
+    "length": 12.531575,
+    "M5_N": 17083.872087717227,
+    "start_s": 1.6497888459299028,
+    "brake_m": 2.7063979812273264,
+    "pivot_s": 4.108829945762684,
+    "lateral_mps2": 2.1247803297527197,
+    "margin": 1.3623599416219228,
+    "positive_work": 1.7401424756695039,
+    "reach_m": 5.0977590000000035,
+    "foot_kPa": 689.2393408875264,
+    "floor": 1.0,
+    "geomean": 1.0
+  },
+  "valid": 49136,
+  "strict": 2605,
+  "integration": {
+    "n": 49,
+    "max_start_rel_128": 0.0006384111955417549,
+    "max_brake_rel_128": 0.0009964609322545837,
+    "max_start_rel_1024": 1.058066241155231e-05,
+    "max_brake_rel_1024": 1.651095326027363e-05,
+    "max_pivot_angle": 4.440892098500626e-16
+  },
+  "scenarios": {
+    "level": {
+      "mu": 0.65,
+      "grade": 0.0,
+      "side": 0.0,
+      "bearing": 1300.0,
+      "muscle": 1.0,
+      "gap": 0.26
+    },
+    "wet_grade": {
+      "mu": 0.38,
+      "grade": 0.08,
+      "side": 0.0,
+      "bearing": 1050.0,
+      "muscle": 1.0,
+      "gap": 0.26
+    },
+    "soft": {
+      "mu": 0.5,
+      "grade": 0.0,
+      "side": 0.0,
+      "bearing": 570.0,
+      "muscle": 1.0,
+      "gap": 0.26
+    },
+    "crossfall": {
+      "mu": 0.48,
+      "grade": 0.0,
+      "side": 9.0,
+      "bearing": 1100.0,
+      "muscle": 1.0,
+      "gap": 0.26
+    },
+    "fatigue": {
+      "mu": 0.62,
+      "grade": 0.0,
+      "side": 0.0,
+      "bearing": 1200.0,
+      "muscle": 0.8,
+      "gap": 0.26
+    },
+    "wide_gape": {
+      "mu": 0.65,
+      "grade": 0.0,
+      "side": 0.0,
+      "bearing": 1300.0,
+      "muscle": 1.0,
+      "gap": 0.35
+    }
+  },
+  "ODE_selected": 192,
+  "n_cycles": 2,
+  "velocity_bins": 1024
+}

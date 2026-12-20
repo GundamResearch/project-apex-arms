@@ -1,0 +1,16 @@
+{
+  "n_proposed": 12582912,
+  "n_duplicate": 0,
+  "n_unique": 12582912,
+  "collided_keys_checked": 4,
+  "valid": 5865392,
+  "strict": 43236,
+  "max_simd_rel_valid": 1.5779530685224666e-06,
+  "max_gpu_rel_valid": 1.6428160164280346e-06,
+  "flip_cuda": 2,
+  "flip_simd": 1,
+  "F_finite_front": 148298,
+  "O_finite_front": 127654,
+  "n_stage2": 49152,
+  "elapsed_s": 22.700013599998783
+}

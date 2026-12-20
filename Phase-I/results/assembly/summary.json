@@ -1,0 +1,13 @@
+{
+  "trials": 640,
+  "steps": 56922026,
+  "groups": 160,
+  "qualified": 17,
+  "complete": 83,
+  "qualified_no_new": 8,
+  "stable": 0,
+  "npaths": 44420298,
+  "seconds": 1064.8598106999998,
+  "xml": "940f57c12617d961c8326d88c256c2a9695776a2d47e69b6705d8201eba2ce91",
+  "protocol": "b0e8dd4a8268a5b2cfd7d4660cb046983099cef122cea0adc194db5ed036993d"
+}

@@ -1,0 +1,31 @@
+﻿name,zh,low,high,reference,meaning
+s,体尺,0.84,1.19,1,s³ = total mass / reference mass
+hl,颅长,0.72,1.32,1,head length
+aspect,颅宽深比,0.65,1.54,1,width / depth ratio
+nl,颈长,0.58,1.58,1,neck length
+bl,躯干长,0.78,1.24,1,hip to shoulder girdle and tail root
+pel,躯干宽深比,0.72,1.55,1,torso width / depth ratio
+tl,尾长,0.53,1.52,1,tail behind sacrum
+al,前肢长,0.45,2.1,1,forelimb scale
+fl,股段长,0.78,1.28,1,thigh length
+sl,胫段长,0.75,1.32,1,shank length
+ml,跖段长,0.62,1.5,1,metatarsal length
+pl,足长,0.76,1.38,1,foot length
+pw,足宽,0.76,1.5,1,foot width
+jaw,颌肌配额,0.68,1.5,1,jaw muscle weight before normalization
+nmu,颈肌配额,0.65,1.6,1,neck muscle weight
+tmu,尾肌配额,0.62,1.45,1,tail muscle weight
+fmu,股肌配额,0.79,1.28,1,thigh muscle weight
+smu,胫肌配额,0.75,1.3,1,distal muscle weight
+hbo,颅骨配额,0.76,1.36,1,cranium and tooth bone weight
+fbo,股骨配额,0.73,1.38,1,femur bone weight
+sbo,胫骨配额,0.72,1.38,1,shank bone weight
+mbo,跖骨配额,0.66,1.54,1,metatarsal bone weight
+pbo,趾骨配额,0.76,1.45,1,digit bone weight
+lever,闭颌内力臂,0.84,1.17,1,adductor moment arm index
+row,后齿位置,0.87,1.14,1,M12 out-lever multiplier
+teeth,单侧有效齿数,9,16,12,"integer maxillary positions, virtual dental arc"
+dental,牙体配额,0.75,1.4,1,fraction of cranial mineral allocated to crowns
+fa,股截面长宽比,0.69,1.46,1,femur pixel x/y aspect
+sa,胫截面长宽比,0.69,1.46,1,shank pixel x/y aspect
+ma,跖截面长宽比,0.69,1.46,1,metatarsal pixel x/y aspect

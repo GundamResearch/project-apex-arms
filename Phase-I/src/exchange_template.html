@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>截面互换台 · PROJECT APEX</title>
+<style>
+*{box-sizing:border-box}html{color:#103540;background:#f3f7f6;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p{margin:0}button,select,a{font:inherit;cursor:pointer;text-decoration:none}button,select{padding:7px 13px;border-radius:5px;border:1px solid #c1d6d5;background:white;color:#103540;font-weight:600}button:hover,select:hover{border-color:#08756d}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #dca638;outline-offset:3px}
+header{background:#092d3a;color:white}main,.wrap{width:min(1270px,94%);margin:auto}.wrap,.head,.filters,.toggle,.note,.stripe,.fact,.viewhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.wrap{padding:15px 0}.brand{font-size:14px;letter-spacing:.17em;font-weight:700}.wrap a{color:#a1ede2;font-weight:600}.head{padding:21px 0 19px}.head p,.note,.muted,small{color:#526d76;font-size:14px}h1{font-size:clamp(25px,2.35vw,35px);line-height:1.3;letter-spacing:.01em;margin-bottom:5px}h2{font-size:19px;line-height:1.4}.download{color:#07685f;border-color:#7eb2a8;background:transparent}
+.filters{padding:13px 0 17px;border-top:1px solid #c8d8d6}.toggle{gap:5px;justify-content:flex-start}label,.toggle>span{font-size:14px;color:#415f68;margin-right:6px;font-weight:600}button[aria-pressed=true]{background:#096e67;color:white;border-color:#096e67}
+.stage{background:#fff;border:1px solid #c8dbd9;border-radius:10px;overflow:hidden}.panels,.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.stage>div.stripe{background:#123c49;color:white;padding:9px 18px;font-size:13px}.ramp{display:flex;gap:9px;align-items:center;white-space:nowrap}.ramp i{display:block;width:145px;height:10px;border-radius:2px;background:linear-gradient(90deg,#146194,#ebf4ed,#bf4019)}
+.frame{padding:18px 20px 13px;min-width:0}.frame+.frame{border-left:1px solid #d5e3e2}.frame:nth-child(2){background:#f1f8f6}.viewhead strong{font-size:19px}.viewhead span{font-size:13px;color:#4b656b}.amt{display:flex;align-items:baseline;gap:9px;margin-top:4px}.amt b{font-size:31px;line-height:1.25}.amt i{margin-left:auto;font-style:normal;font-weight:bold;font-size:17px}canvas{display:block;width:100%;height:clamp(185px,17vw,248px);margin:6px 0}small{text-wrap:balance}.footdata{border-top:1px solid #d3e0de;padding-top:7px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}.footdata small{font-size:13px}
+.parts{padding:14px 4px;border-top:1px solid #ccdedb}.parts>div{padding:0 15px;border-right:1px solid #e2edeb;justify-content:center}.parts>div:last-child{border:0}.note{gap:6px;padding:11px 2px}.down{color:#006f65}.up{color:#b33f1d}.fact{padding:15px 0}.fact span{font-size:14px;color:#4a6972}.matrix{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}.cell{display:flex;flex-direction:column;gap:5px;align-items:stretch;justify-content:flex-end;padding:10px 8px;font-weight:400;text-align:center;line-height:1.35}.cell b{font-size:18px}.cell span{font-size:12px}.cell i{display:block;height:5px;background:#b9dcd6}.cell[aria-pressed=true] i{background:#a5eee0}.detail{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:22px 0;padding:20px 0;border-top:1px solid #cbddda}.detail p{margin-top:7px;color:#47646c;font-size:14px}.detail .line{display:flex;flex-wrap:wrap;gap:5px 14px;margin:8px 0;font-size:14px}.detail .line b{font-size:16px}footer{padding:16px 0 29px;color:#5a7276;font-size:12px;border-top:1px solid #c8d8d6;overflow-wrap:anywhere}
+@media(max-width:960px){.frame{padding:13px 10px}.parts>div{padding:6px 2px}.viewhead{gap:2px}.parts>div>span{flex-basis:100%;text-align:center}.matrix{grid-template-columns:repeat(4,1fr)}.amt{gap:4px}.amt b{font-size:25px}.amt i{font-size:15px}.ramp i{width:96px}}
+@media(max-width:685px){.wrap{gap:4px}.brand,.wrap a{font-size:12px}.head p,.note{font-size:13px}.filters{gap:8px}.toggle button{font-size:14px;padding:7px 9px}.panels{grid-template-columns:1fr 1fr}.frame:nth-child(2){grid-column:1 / 3;grid-row:1}.frame:nth-child(2) canvas{height:198px}.frame:nth-child(1),.frame:nth-child(3){border-top:1px solid #d3e0de}.frame+.frame:nth-child(2){border-left:0}.viewhead strong{font-size:16px}.amt{flex-wrap:wrap}.amt b{font-size:22px}.amt i{font-size:13px}.amt{font-size:12px}canvas{height:138px}.parts>div{display:grid;grid-template-columns:1fr;padding:2px 4px}.parts button{font-size:13px;padding:5px 3px}.footdata small{font-size:11px}.stage>div.stripe{gap:2px;padding:8px 10px}.detail{grid-template-columns:1fr;gap:18px}.cell{padding:8px 3px}.cell b{font-size:15px}.cell span{font-size:11px}.matrix{gap:4px}.ramp i{width:72px}.fact{gap:5px}.stripe,.ramp{font-size:12px}.head{padding-top:14px}}
+@media(max-width:365px){.matrix{grid-template-columns:repeat(2,1fr)}.brand{font-size:11px}.amt i{margin-left:2px}.ramp{gap:5px}.frame{padding:10px 6px}.toggle button{padding:6px 8px}}
+</style></head>
+<body><header><div class="wrap"><div class="brand">PROJECT APEX　/　19</div><a href="index.html">进入三维实验室 ↗</a></div></header>
+<main><div class="head"><div><h1>截面互换台</h1><p>换掉一种因素，看腿段峰值怎样变化。选择来自同一扰动的两套载荷、形状与材料面积。</p></div><button id="save" class="download">导出 8 种组合 ↓</button></div>
+<div class="filters"><div><label for="case">配对场景</label><select id="case"></select></div><div class="toggle" id="law"></div><div class="toggle" id="segment"></div><button id="reset">恢复示例</button></div>
+<div class="stage"><div class="stripe"><div>5 Hz 梁应力　·　标尺 50 mm</div><div class="ramp"><span id="neg"></span><i title="白色中点对应零正应力"></i><span id="pos"></span></div></div>
+<div class="panels" id="panels"></div>
+<div class="parts"><div class="toggle" id="load"></div><div class="toggle" id="shape"></div><div class="toggle" id="area"></div></div>
+<div class="note" id="pointer" role="status" style="padding:9px 15px;background:#edf3f3">移动指针或轻点材料像素，查看该处的正应力。</div></div>
+<div class="note">圆环标出各方案的最大绝对值。三张图取各自峰值时刻，所在侧和投影可能不同。中间组合只替换截面输入，不重新求解步态。</div>
+<div class="fact"><h2>八种互换结果 <span>　MPa</span></h2><span>按载荷、形状、面积排列。S 代表 Stan，R 代表 RC3B。</span></div><div class="matrix" id="matrix"></div>
+<div class="detail"><section><h2>从 Stan 换到 RC3B</h2><div id="terms" class="line"></div><p>按六种顺序替换三个因素，取每项边际变化的平均数。下调为负，上调为正。各项相加等于两个端点之间的变化，显示值经过四舍五入。</p></section>
+<section><h2>怎么读这个实验</h2><p id="summary"></p><p>这 14 组是 128 组中双方都完成规定运动且达速的子集，都使用受约束的 S4 开环控制。方框异常步已重解，积分步长 100 μs。截面按各自参考点受力，数值分摊只解释这组模型。</p></section></div>
+<footer>PROJECT APEX　/　报告第 19 章 · 56 次载荷重采 · 672 种互换结果　/　截面改编自 W. Sellers (2017) · doi.org/10.6084/m9.figshare.4700275.v1 · CC BY 4.0</footer></main>
+<script>
+"use strict";
+const pack=%%DATA%%;
+const $=id=>document.getElementById(id), out=(i,s)=>$(i).textContent=s;
+let cfg={id:'P05',law:'box',segment:'shank',bits:'010'};
+const labels=['载荷','形状','面积'],keys=['load','shape','area'],seg={thigh:'股段',shank:'胫段',tarsus:'跖段'};
+const ids=[...new Set(Object.values(pack.data).map(q=>q['000'].case))];
+$('case').innerHTML=ids.map(k=>'<option>'+k+'</option>').join('');$('case').onchange=e=>{cfg.id=e.target.value;refresh()};
+const controls=(id,label,options,click)=>{$(id).setAttribute('role','group');$(id).setAttribute('aria-label',label);$(id).innerHTML='<span>'+label+'</span>';for(const [key,v] of Object.entries(options)){let b=document.createElement('button');b.textContent=v;b.dataset.key=key;b.onclick=()=>{click(key);refresh()};$(id).append(b)}};
+controls('law','摩擦',{box:'方框',disk:'圆盘'},k=>cfg.law=k);
+controls('segment','腿段',seg,k=>cfg.segment=k);
+keys.forEach((k,i)=>controls(k,labels[i],['Stan','RC3B'],v=>cfg.bits=cfg.bits.slice(0,i)+v+cfg.bits.slice(i+1)));
+const active=(id,v)=>$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.key===v));
+$('reset').onclick=()=>{cfg={id:'P05',law:'box',segment:'shank',bits:'010'};refresh()};
+const set=()=>pack.data[[cfg.id,cfg.law,cfg.segment].join('_')],fmt=(x,n=2)=>(Math.abs(x)<.5*10**(-n)?0:x).toFixed(n),sign=x=>(x>=.005?'+':'')+fmt(x),tone=x=>x<-.005?'down':x>.005?'up':'';
+function field(q){
+ const d=pack.boards[q.shape+'_'+q.shaft],scale=Math.sqrt(q.area_mm2),sx=d.dx*scale,sy=d.dy*scale,area=q.area_mm2/d.occupied.length;
+ let X=0,Y=0,Z=0;
+ const a=d.occupied.map(k=>{let x=(k%d.nx+.5-d.cx)*sx,y=(Math.floor(k/d.nx)+.5-d.cy)*sy;X+=x*x*area;Y+=y*y*area;Z+=x*y*area;return {x,y}});
+ const D=X*Y-Z*Z,B=1000*(X*q.Mx_Nm+Z*q.My_Nm)/D,C=1000*(Y*q.My_Nm+Z*q.Mx_Nm)/D;
+ let tip={s:0};
+ for(const p of a){p.s=q.force_N/q.area_mm2+B*p.y-C*p.x;if(Math.abs(p.s)>Math.abs(tip.s))tip=p}
+ if(Math.abs(Math.abs(tip.s)-q.peak)>1e-6)throw Error('截面与存档不符');
+ return {a,tip,sx,sy};
+}
+const colored=(val,limit)=>{
+ let t=Math.min(1,Math.abs(val)/limit),end=val<0?[10,83,146]:[190,57,17];return 'rgb('+[223,236,230].map((v,i)=>Math.round(v+(end[i]-v)*t)).join(',')+')'
+};
+const prompt='移动指针或轻点材料像素，查看该处的正应力。';
+function paint(el,q,limit,name){
+ const {a,tip,sx,sy}=field(q),w=el.clientWidth,h=el.clientHeight,D=Math.max(2,window.devicePixelRatio||1);
+ if(!w||!h)return;
+ el.width=Math.round(w*D);el.height=Math.round(h*D);
+ let c=el.getContext('2d');c.scale(D,D);
+ const z=(Math.min(w,h)-19)/2/pack.extent,X=t=>w*.5+t*z,Y=t=>h*.5-t*z;
+ c.strokeStyle='#ccdbda';c.lineWidth=1;c.setLineDash([2,4]);c.beginPath();c.moveTo(X(0),6);c.lineTo(X(0),h-6);c.moveTo(3,Y(0));c.lineTo(w-3,Y(0));c.stroke();c.setLineDash([]);
+ for(let p of a){c.fillStyle=colored(p.s,limit);c.fillRect(X(p.x-sx/2)-.14,Y(p.y+sy/2)-.14,sx*z+.28,sy*z+.28)}
+ c.beginPath();c.arc(X(tip.x),Y(tip.y),5,0,Math.PI*2);c.strokeStyle='#092936';c.lineWidth=4;c.stroke();c.strokeStyle='white';c.lineWidth=1.8;c.stroke();
+ c.beginPath();c.moveTo(5,h-8);c.lineTo(5+50*z,h-8);c.strokeStyle='#204453';c.lineWidth=2;c.stroke();c.fillStyle='#204453';c.font='11px Segoe UI';c.fillText('50 mm',5,h-13);
+ el.onpointerleave=()=>out('pointer',prompt);
+ el.onpointermove=el.onpointerdown=e=>{let r=el.getBoundingClientRect(),x=(e.clientX-r.left-w*.5)/z,y=-(e.clientY-r.top-h*.5)/z;
+ let p=a.find(t=>Math.abs(t.x-x)<=sx/2&&Math.abs(t.y-y)<=sy/2);
+ out('pointer',p?name+'　x '+fmt(p.x,1)+' mm　y '+fmt(p.y,1)+' mm　正应力 '+sign(p.s)+' MPa':prompt)};
+}
+function decomposition(q){
+ let sums=[0,0,0];
+ for(const a of ['012','021','102','120','201','210']){
+ let bits='000';for(const i0 of a){let i=+i0,after=bits.slice(0,i)+'1'+bits.slice(i+1);sums[i]+=(q[after].peak-q[bits].peak)/6;bits=after}
+ }
+ return sums
+}
+const states=Array.from({length:8},(_,i)=>i.toString(2).padStart(3,'0'));
+const short=k=>k.split('').map(v=>v==='0'?'S':'R').join(' · ');
+$('matrix').innerHTML=states.map(k=>'<button class="cell" data-key="'+k+'"></button>').join('');
+$('matrix').querySelectorAll('button').forEach(b=>b.onclick=()=>{cfg.bits=b.dataset.key;refresh()});
+function refresh(){
+ const q=set(),mx=Math.max(...states.map(k=>q[k].peak)),limit=Math.ceil(mx/10)*10;
+ $('case').value=cfg.id;
+ active('law',cfg.law);active('segment',cfg.segment);active('matrix',cfg.bits);keys.forEach((k,i)=>active(k,cfg.bits[i]));
+ out('neg','−'+limit);out('pos','+'+limit+' MPa　白色为 0');out('pointer',prompt);
+ let names=['Stan','当前组合','RC3B'],items=[q['000'],q[cfg.bits],q['111']];
+ $('panels').innerHTML=items.map((u,i)=>{
+ let diff=(u.peak/items[0].peak-1)*100;
+ return '<div class="frame"><div class="viewhead"><strong>'+names[i]+'</strong><span>'+short(u.state)+'</span></div><div class="amt"><b>'+fmt(u.peak)+'</b> MPa <i class="'+tone(diff)+'">'+(i?sign(diff)+'%':'基准')+'</i></div><canvas role="img" aria-label="'+names[i]+' 的峰时正应力场"></canvas><div class="footdata"><small>'+(u.shaft.startsWith('Left')?'左':'右')+seg[cfg.segment]+' · '+(u.axis==='local'?'局部轴':'原投影')+' · '+fmt(u.step/10000,4)+' s</small><small>'+fmt(u.area_mm2,0)+' mm²</small></div></div>'
+ }).join('');
+ document.querySelectorAll('canvas').forEach((el,i)=>paint(el,items[i],limit,names[i]));
+ $('matrix').querySelectorAll('button').forEach(b=>{
+ let k=b.dataset.key;b.innerHTML='<span>'+short(k)+'</span><b>'+fmt(q[k].peak)+'</b><i style="width:'+fmt(q[k].peak/mx*100)+'%"></i>'
+ });
+ let sums=decomposition(q);sums.push(items[2].peak-items[0].peak);
+ $('terms').innerHTML=sums.map((v,j)=>'<span>'+(labels[j]||'总变化')+' <b class="'+tone(v)+'">'+sign(v)+'</b></span>').join('')+'<span>MPa</span>';
+ let u=items[1];
+ out('summary',cfg.id+' · '+seg[cfg.segment]+'。当前以 '+u.load+' 的载荷作用于 '+u.shape+' 的形状，材料面积取自 '+u.area+'。峰时轴力 '+fmt(u.force_N/1000,1)+' kN，两个弯矩分别为 '+fmt(u.Mx_Nm/1000,2)+' 和 '+fmt(u.My_Nm/1000,2)+' kN·m。')
+}
+$('save').onclick=()=>{
+ const q=set(),cols=Object.keys(q['000']);
+ let text=[cols.join(','),...states.map(k=>cols.map(i=>i==='state'?'b'+q[k][i]:q[k][i]).join(','))].join('\r\n');
+ let a=document.createElement('a'),url=URL.createObjectURL(new Blob(['\uFEFF'+text],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='APEX_'+cfg.id+'_'+cfg.segment+'_'+cfg.law+'_sections.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+};
+window.addEventListener('resize',refresh);refresh();
+</script></body></html>
