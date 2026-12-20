@@ -1,0 +1,63 @@
+guild,index,key,description,initial,lower,upper,sd
+focal,0,mass,log total body mass relative to 7206.50 kg,0.0,-1.61,0.75,0.052
+focal,1,head,log transverse skull factor,0.0,-0.27,0.25,0.012
+focal,2,hind,residual log distal length,0.0,-0.185,0.185,0.008
+focal,3,arm,log arm length factor,0.0,-0.65,0.84,0.037
+focal,4,flex,log arm contractile area factor,0.0,-0.83,1.43,0.052
+focal,5,arc,log angular excursion factor,0.0,-0.76,0.64,0.03
+focal,6,grip,log contact retention factor,0.0,-0.59,0.72,0.032
+focal,7,crown,log crown height factor,0.0,-0.38,0.38,0.017
+focal,8,girth,log tooth width factor,0.0,-0.32,0.32,0.015
+focal,9,curve,log relative tooth hook,0.0,-0.5,0.5,0.024
+focal,10,tail,log tail length factor,0.0,-0.26,0.21,0.011
+focal,11,depth,log tail radius factor,0.0,-0.216,0.215,0.01
+focal,12,caudal,shift in log odds of tail contractile fraction,0.0,-0.96,0.96,0.046
+focal,13,neck,log neck length factor,0.0,-0.235,0.235,0.011
+focal,14,nflex,log neck contractile area residual,0.0,-0.55,0.55,0.027
+focal,15,coat,log odds of insulated area fraction,-2.75,-5.3,1.8,0.14
+focal,16,loft,log loft relative to 9 mm,0.0,-1.55,1.55,0.068
+focal,17,sight,log visual cue acuity,0.0,-0.46,0.42,0.021
+focal,18,scent,log olfactory cue acuity,0.0,-0.46,0.42,0.021
+focal,19,learn,within-life updating gain,0.24,0.0,1.0,0.034
+focal,20,retain,persistence of past outcomes,0.5,0.0,1.0,0.034
+focal,21,prefer,innate prey size preference,0.0,-1.25,1.25,0.055
+focal,22,persist,pursuit persistence,0.0,-1.0,1.0,0.046
+focal,23,detour,indirect approach preference,0.0,-1.0,1.0,0.046
+focal,24,social,attention to conspecific information,0.16,0.0,1.0,0.033
+focal,25,carrion,fractional effort sought on carrion pool,0.12,0.0,1.0,0.033
+rival,0,mass,log total body mass relative to 7206.50 kg,-0.97,-1.61,0.75,0.052
+rival,1,head,log transverse skull factor,-0.105,-0.27,0.25,0.012
+rival,2,hind,residual log distal length,0.055,-0.185,0.185,0.008
+rival,3,arm,log arm length factor,0.0,-0.65,0.84,0.037
+rival,4,flex,log arm contractile area factor,0.0,-0.83,1.43,0.052
+rival,5,arc,log angular excursion factor,0.0,-0.76,0.64,0.03
+rival,6,grip,log contact retention factor,0.0,-0.59,0.72,0.032
+rival,7,crown,log crown height factor,0.0,-0.38,0.38,0.017
+rival,8,girth,log tooth width factor,0.0,-0.32,0.32,0.015
+rival,9,curve,log relative tooth hook,0.0,-0.5,0.5,0.024
+rival,10,tail,log tail length factor,0.0,-0.26,0.21,0.011
+rival,11,depth,log tail radius factor,0.0,-0.216,0.215,0.01
+rival,12,caudal,shift in log odds of tail contractile fraction,0.0,-0.96,0.96,0.046
+rival,13,neck,log neck length factor,0.0,-0.235,0.235,0.011
+rival,14,nflex,log neck contractile area residual,0.0,-0.55,0.55,0.027
+rival,15,coat,log odds of insulated area fraction,-2.75,-5.3,1.8,0.14
+rival,16,loft,log loft relative to 9 mm,0.0,-1.55,1.55,0.068
+rival,17,sight,log visual cue acuity,0.0,-0.46,0.42,0.021
+rival,18,scent,log olfactory cue acuity,0.0,-0.46,0.42,0.021
+rival,19,learn,within-life updating gain,0.24,0.0,1.0,0.034
+rival,20,retain,persistence of past outcomes,0.5,0.0,1.0,0.034
+rival,21,prefer,innate prey size preference,-0.42,-1.25,1.25,0.055
+rival,22,persist,pursuit persistence,0.0,-1.0,1.0,0.046
+rival,23,detour,indirect approach preference,0.27,-1.0,1.0,0.046
+rival,24,social,attention to conspecific information,0.16,0.0,1.0,0.033
+rival,25,carrion,fractional effort sought on carrion pool,0.38,0.0,1.0,0.033
+grazer,0,size,log prey mass versus one tonne,-0.16251892949777494,-1.55,2.5,0.056
+grazer,1,armor,defensive allocation,0.24,0.01,0.99,0.031
+grazer,2,vigil,vigilance,0.45,0.01,0.99,0.031
+grazer,3,escape,escape capacity,0.56,0.01,0.99,0.031
+grazer,4,diet,relative browse use,0.24,0.01,0.99,0.035
+browser,0,size,log prey mass versus one tonne,1.5040773967762742,-1.55,2.5,0.056
+browser,1,armor,defensive allocation,0.46,0.01,0.99,0.031
+browser,2,vigil,vigilance,0.36,0.01,0.99,0.031
+browser,3,escape,escape capacity,0.38,0.01,0.99,0.031
+browser,4,diet,relative browse use,0.75,0.01,0.99,0.035
